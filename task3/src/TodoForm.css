@@ -1,0 +1,23 @@
+.todo-form {
+  display: flex;
+  justify-content: space-between;
+  gap:10px;
+  margin-bottom: 20px;
+}
+.todo-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+.todo-form button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #93cbc6;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}

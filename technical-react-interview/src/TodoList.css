@@ -1,0 +1,72 @@
+.App {
+ max-width: 400px;
+ margin: 40px auto;
+ background:  #f4f4f4;
+ border-radius: 12px;
+ box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+}
+
+.todo-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+.todo-input {
+  display: flex;
+  justify-content: space-between;
+  gap:10px;
+  margin-bottom: 20px;
+}
+.todo-input input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+.todo-input button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #93cbc6;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.todo-input button:hover {
+  background-color: #218838;
+}
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+.todo-item {
+  background: white;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.todo-item button {
+  border: none;
+  background-color: #dc3545;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
